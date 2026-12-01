@@ -72,7 +72,7 @@ textarea{width:100%;min-height:120px;font-family:var(--f-mono);font-size:12px;ba
 <div class="wrap">
   <header>
     <h1>原神兌換碼簿</h1>
-    <p class="sub">國際服／亞服（Asia）適用・資料查核於 2026/11/30 08:52（UTC+8）・點「前往兌換」會自動記下兌換時間</p>
+    <p class="sub">國際服／亞服（Asia）適用・資料查核於 2026/12/01 08:58（UTC+8）・點「前往兌換」會自動記下兌換時間</p>
   </header>
 
   <div class="stats">
@@ -118,12 +118,12 @@ textarea{width:100%;min-height:120px;font-family:var(--f-mono);font-size:12px;ba
 const BASE="https://genshin.hoyoverse.com/zh-tw/gift?code=";
 const LIVE_END=new Date("2026-11-29T00:00:00+08:00");
 const CODES=[
- {c:"PJ2KEBRAYSRM",g:"on",gem:60,r:"原石×60、冒險家的經驗×5",tag:"Gachafeed、Pocket Tactics、Beebom 列有效"},
- {c:"QYJWFB784MFL",g:"on",gem:60,r:"原石×60、冒險家的經驗×5",tag:"Gachafeed、Pocket Tactics、HoyoBuild 列有效"},
- {c:"POYMANSXF877",g:"on",gem:20,r:"原石×20、複製晶（Geodes of Replication）×160",tag:"創作者碼，11/20 新增；Gachafeed、Pocket Tactics 列有效，創作者卡片註明最晚 12/16 00:00"},
- {c:"CDOF4X83H7X2",g:"mat",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"Gachafeed（11/28）、Pocket Tactics（11/27）列有效"},
- {c:"AZHGG7H2ZQZS",g:"mat",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"11/26 新增；Gachafeed（11/28）、Timesaver（11/28）列有效，Pocket Tactics（11/27）尚未收錄"},
- {c:"GENSHINGIFT",g:"try",gem:50,r:"原石×50、大英雄的經驗×3",tag:"常駐碼，Pocket Tactics 稱「時有時無」，Timesaver 列為有爭議，容易顯示已達上限"}
+ {c:"PJ2KEBRAYSRM",g:"on",gem:60,r:"原石×60、冒險家的經驗×5",tag:"Dexerto（11/28）、Pocket Tactics（11/27）、Beebom（11/17）列有效"},
+ {c:"QYJWFB784MFL",g:"on",gem:60,r:"原石×60、冒險家的經驗×5",tag:"Dexerto（11/28）、Pocket Tactics（11/27）、HoyoBuild 列有效"},
+ {c:"POYMANSXF877",g:"on",gem:20,r:"原石×20、複製晶（Geodes of Replication）×160",tag:"創作者碼，11/20 新增；Dexerto（11/28）、Pocket Tactics（11/27）列有效，創作者卡片註明最晚 12/16 00:00"},
+ {c:"CDOF4X83H7X2",g:"mat",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"Dexerto（11/28）、Pocket Tactics（11/27）、Gachafeed（11/28）列有效"},
+ {c:"AZHGG7H2ZQZS",g:"mat",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"11/26 新增；Gachafeed、Timesaver（11/28）列有效；Dexerto、Pocket Tactics 尚未收錄"},
+ {c:"GENSHINGIFT",g:"try",gem:50,r:"原石×50、大英雄的經驗×3",tag:"常駐碼，Dexerto、Pocket Tactics、Beebom 列有效但 PocketGamer 列為過期，Timesaver 列為有爭議，容易顯示已達上限"}
 ];
 const KEY="genshin-redeem-log-v1";
 let log={};
