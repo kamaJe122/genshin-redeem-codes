@@ -72,7 +72,7 @@ textarea{width:100%;min-height:120px;font-family:var(--f-mono);font-size:12px;ba
 <div class="wrap">
   <header>
     <h1>原神兌換碼簿</h1>
-    <p class="sub">國際服／亞服（Asia）適用・資料查核於 2026/12/02 08:57（UTC+8）・點「前往兌換」會自動記下兌換時間</p>
+    <p class="sub">國際服／亞服（Asia）適用・資料查核於 2026/12/03 08:55（UTC+8）・點「前往兌換」會自動記下兌換時間</p>
   </header>
 
   <div class="stats">
@@ -82,7 +82,7 @@ textarea{width:100%;min-height:120px;font-family:var(--f-mono);font-size:12px;ba
   </div>
 
   <div class="banner">
-    <div><strong>官方限時碼</strong><br><span class="sub" style="margin:0">目前沒有進行中的直播碼；ArchonsAnswers 已於 11/29 00:00 失效。7.3 前瞻直播日期官方尚未公布（Timesaver 預估 12/4（五）或 12/5（六）晚間，非官方）</span></div>
+    <div><strong>官方限時碼</strong><br><span class="sub" style="margin:0">目前沒有進行中的直播碼；ArchonsAnswers 已於 11/29 00:00 失效。7.3 前瞻直播官方定於 12/4（五）20:00（UTC+8），屆時預計公布新直播碼</span></div>
     <div class="cd" id="cd">--</div>
   </div>
 
@@ -94,7 +94,7 @@ textarea{width:100%;min-height:120px;font-family:var(--f-mono);font-size:12px;ba
   <div id="confirmBox" class="confirm" hidden>確定清除所有兌換紀錄？<button id="yesReset" type="button">清除</button><button id="noReset" type="button">取消</button></div>
   <textarea id="shareBox" hidden readonly aria-label="分享文字"></textarea>
 
-  <section><h2>限時直播碼／官方限時碼 <small>0 組・目前沒有進行中的直播碼（7.3 前瞻直播預估 12/4 或 12/5，官方未公布）</small></h2><div class="list" id="g-live"></div></section>
+  <section><h2>限時直播碼／官方限時碼 <small>0 組・目前沒有進行中的直播碼（7.3 前瞻直播：12/4（五）20:00 UTC+8）</small></h2><div class="list" id="g-live"></div></section>
   <section><h2>一般有效碼 <small>3 組・共 140 原石・多家來源都列為有效，未公布期限</small></h2><div class="list" id="g-on"></div></section>
   <section><h2>素材碼 <small>2 組・沒有原石，但有摩拉／經驗／礦石／料理</small></h2><div class="list" id="g-mat"></div></section>
   <section><h2>可以試試看 <small>1 組・共 50 原石・來源不一致或只有單一來源，失敗很正常</small></h2><div class="list" id="g-try"></div></section>
@@ -118,11 +118,11 @@ textarea{width:100%;min-height:120px;font-family:var(--f-mono);font-size:12px;ba
 const BASE="https://genshin.hoyoverse.com/zh-tw/gift?code=";
 const LIVE_END=new Date("2026-11-29T00:00:00+08:00");
 const CODES=[
- {c:"PJ2KEBRAYSRM",g:"on",gem:60,r:"原石×60、冒險家的經驗×5",tag:"Dexerto（12/1）、Gachafeed（12/1）、Timesaver（12/1）、Pocket Tactics（11/27）列有效"},
- {c:"QYJWFB784MFL",g:"on",gem:60,r:"原石×60、冒險家的經驗×5",tag:"Dexerto（12/1）、Gachafeed（12/1）、Timesaver（12/1）、Pocket Tactics（11/27）列有效"},
+ {c:"PJ2KEBRAYSRM",g:"on",gem:60,r:"原石×60、冒險家的經驗×5",tag:"Dexerto（12/1）、Gachafeed（12/2）、Timesaver（12/1）、Pocket Tactics（11/27）列有效"},
+ {c:"QYJWFB784MFL",g:"on",gem:60,r:"原石×60、冒險家的經驗×5",tag:"Dexerto（12/1）、Gachafeed（12/2）、Timesaver（12/1）、Pocket Tactics（11/27）列有效"},
  {c:"POYMANSXF877",g:"on",gem:20,r:"原石×20、複製晶（Geodes of Replication）×160",tag:"創作者碼，11/20 新增；Dexerto、Gachafeed、Timesaver、Pocket Tactics 列有效，創作者卡片註明最晚 12/16 00:00"},
- {c:"CDOF4X83H7X2",g:"mat",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"Dexerto（12/1）、Gachafeed（12/1）、Timesaver、Pocket Tactics 列有效"},
- {c:"AZHGG7H2ZQZS",g:"mat",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"11/26 新增；Gachafeed（12/1）、Timesaver（12/1）列有效；Dexerto、Pocket Tactics 尚未收錄"},
+ {c:"CDOF4X83H7X2",g:"mat",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"Dexerto（12/1）、Gachafeed（12/2）、Timesaver、Pocket Tactics 列有效"},
+ {c:"AZHGG7H2ZQZS",g:"mat",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"11/26 新增；Gachafeed（12/2）、Timesaver（12/1）列有效；Dexerto、Pocket Tactics 尚未收錄"},
  {c:"GENSHINGIFT",g:"try",gem:50,r:"原石×50、大英雄的經驗×3",tag:"常駐碼，Dexerto、Pocket Tactics、Timesaver 列有效但 Gachafeed 未收錄、MobileGamingHub 提醒可能已達使用上限，容易顯示已達上限"}
 ];
 const KEY="genshin-redeem-log-v1";
@@ -169,7 +169,7 @@ function render(){
 
 function shareText(){
   const live=CODES.filter(x=>!isDead(x)&&x.g!=="try");
-  return "🎁 原神兌換碼（國際服／亞服）\n"+live.map(x=>`${x.c}｜${x.r}\n${BASE+x.c}`).join("\n\n")+"\n\n目前沒有進行中的直播碼（ArchonsAnswers 已於 11/29 00:00 失效）；7.3 前瞻直播日期官方尚未公布（預估 12/4 或 12/5），直播碼通常只有約 3 天，公布後會再更新。素材碼與一般碼未公布期限，要領請盡早！";
+  return "🎁 原神兌換碼（國際服／亞服）\n"+live.map(x=>`${x.c}｜${x.r}\n${BASE+x.c}`).join("\n\n")+"\n\n目前沒有進行中的直播碼（ArchonsAnswers 已於 11/29 00:00 失效）；7.3 前瞻直播定於 12/4（五）20:00（UTC+8），直播碼通常限時，公布後會再更新。素材碼與一般碼未公布期限，要領請盡早！";
 }
 
 document.addEventListener("click",async e=>{
