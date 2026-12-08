@@ -191,7 +191,7 @@ document.getElementById("yesReset").onclick=()=>{log={};save();render();document
 
 function tick(){
   const ms=LIVE_END-Date.now(),el=document.getElementById("cd");
-  if(ms<=0){el.textContent="目前沒有進行中的直播碼";document.getElementById("liveNote").textContent="7.3 前瞻直播碼已於 12/7 12:00（UTC+8）失效";if(!tick.done){tick.done=1;render()}return}
+  if(ms<=0){el.textContent="目前沒有進行中的直播碼";document.getElementById("liveNote").textContent="7.3 前瞻直播碼已於 12/7 12:00（UTC+8）失效；7.3 版本預計 12/16 上線";if(!tick.done){tick.done=1;render()}return}
   const h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4),s=Math.floor(ms%6e4/1e3);
   el.textContent=`剩 ${h} 時 ${String(m).padStart(2,"0")} 分 ${String(s).padStart(2,"0")} 秒`;
 }
