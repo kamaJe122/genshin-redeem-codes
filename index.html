@@ -72,7 +72,7 @@ textarea{width:100%;min-height:120px;font-family:var(--f-mono);font-size:12px;ba
 <div class="wrap">
   <header>
     <h1>原神兌換碼簿</h1>
-    <p class="sub">國際服／亞服（Asia）適用・資料查核於 2026/12/16 08:55（UTC+8）・點「前往兌換」會自動記下兌換時間</p>
+    <p class="sub">國際服／亞服（Asia）適用・資料查核於 2026/12/17 08:58（UTC+8）・點「前往兌換」會自動記下兌換時間</p>
   </header>
 
   <div class="stats">
@@ -82,7 +82,7 @@ textarea{width:100%;min-height:120px;font-family:var(--f-mono);font-size:12px;ba
   </div>
 
   <div class="banner">
-    <div><strong>官方限時碼</strong><br><span class="sub" style="margin:0" id="liveNote">7.3 前瞻直播碼已於 12/7 12:00（UTC+8）失效；7.3 版本 12/16 更新，Timesaver 指出維護補償 300 原石會寄到遊戲信箱（非兌換碼）</span></div>
+    <div><strong>官方限時碼</strong><br><span class="sub" style="margin:0" id="liveNote">官方限時碼 TsaritsasCallToArms（40 原石）：7.3「女皇招集令（Tsaritsa's Call to Arms）」活動碼，2027/1/15 23:59（UTC+8）失效</span></div>
     <div class="cd" id="cd">目前沒有進行中的直播碼</div>
   </div>
 
@@ -94,13 +94,13 @@ textarea{width:100%;min-height:120px;font-family:var(--f-mono);font-size:12px;ba
   <div id="confirmBox" class="confirm" hidden>確定清除所有兌換紀錄？<button id="yesReset" type="button">清除</button><button id="noReset" type="button">取消</button></div>
   <textarea id="shareBox" hidden readonly aria-label="分享文字"></textarea>
 
-  <section><h2>限時直播碼／官方限時碼 <small>0 組・目前沒有進行中的直播碼</small></h2><div class="list" id="g-live"></div></section>
+  <section><h2>限時直播碼／官方限時碼 <small>1 組・40 原石・官方公布失效時間</small></h2><div class="list" id="g-live"></div></section>
   <section><h2>一般有效碼 <small>3 組・共 180 原石・至少兩個來源列為有效</small></h2><div class="list" id="g-on"></div></section>
-  <section><h2>素材碼 <small>7 組・沒有原石，但有摩拉／經驗／礦石／料理</small></h2><div class="list" id="g-mat"></div></section>
-  <section><h2>可以試試看 <small>7 組・共 250 原石・來源不一致或只有單一來源，失敗很正常</small></h2><div class="list" id="g-try"></div></section>
+  <section><h2>素材碼 <small>10 組・沒有原石，但有摩拉／經驗／礦石／料理</small></h2><div class="list" id="g-mat"></div></section>
+  <section><h2>可以試試看 <small>8 組・共 190 原石・來源不一致或只有單一來源，失敗很正常</small></h2><div class="list" id="g-try"></div></section>
 
   <details><summary>已確認過期（不必再試）</summary>
-    <div class="dead-list">THEWORLDSHELOVES・CRYOARCHONAFS・THEHEADMAID（12/7 12:00 官方期限已過）・SB8UJ9H7NH8V（Timesaver 12/6 更正為 2023 年舊碼）・ArchonsAnswers（11/29 00:00 官方期限已過）・MIJIQ23V2437（11/29 Gachafeed、Pocket Tactics、Game8 列為過期）・NEEIJB764CA3・Y6JYMKV6JKSL・PNKZ3WLNN8G6（11/24 Timesaver、Pocket Tactics 列為過期）・QYJW92K1DS3X・QYJW21ZVV5Z8・QYJWQVRI39BE・OKTCV81F9H8D・DATG5HG1PL89（11/24 四個來源皆未列為有效）</div>
+    <div class="dead-list">2BJ64QRZ7RT8（12/17 Genshin.im、Dotesports、igitems 列為過期）・THEWORLDSHELOVES・CRYOARCHONAFS・THEHEADMAID（12/7 12:00 官方期限已過）・SB8UJ9H7NH8V（Timesaver 12/6 更正為 2023 年舊碼）・ArchonsAnswers（11/29 00:00 官方期限已過）・MIJIQ23V2437（11/29 Gachafeed、Pocket Tactics、Game8 列為過期）・NEEIJB764CA3・Y6JYMKV6JKSL・PNKZ3WLNN8G6（11/24 Timesaver、Pocket Tactics 列為過期）・QYJW92K1DS3X・QYJW21ZVV5Z8・QYJWQVRI39BE（11/24 四個來源皆未列為有效）</div>
   </details>
 
   <div class="note">兌換條件
@@ -116,25 +116,30 @@ textarea{width:100%;min-height:120px;font-family:var(--f-mono);font-size:12px;ba
 
 <script>
 const BASE="https://genshin.hoyoverse.com/zh-tw/gift?code=";
-const LIVE_END=new Date("2026-12-07T12:00:00+08:00");
+const LIVE_END=new Date("2027-01-15T23:59:00+08:00");
 const CODES=[
- {c:"BDDXLL2RKD9S",g:"on",gem:60,r:"原石×60、冒險家的經驗×5",tag:"Timesaver、Genshin.im、Kaption、Gamertag Mythras、Lawod、Gamevika 等列有效"},
- {c:"PJ2KEBRAYSRM",g:"on",gem:60,r:"原石×60、冒險家的經驗×5",tag:"Timesaver、Genshin.im、Kaption、Gamertag Mythras、Lawod、Gamevika 等列有效；非官方期限：Gachafeed 寫 12/29、Gamertag Mythras 寫 12/30，另有 HoYoLAB 玩家文寫只到 7.2 版本結束，今天就領"},
- {c:"QYJWFB784MFL",g:"on",gem:60,r:"原石×60、冒險家的經驗×5",tag:"Timesaver、Genshin.im、Kaption、Gamertag Mythras、Lawod、Gamevika 等列有效"},
- {c:"CDOF4X83H7X2",g:"mat",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"Timesaver、Genshin.im、Kaption、Gamertag Mythras、Lawod、Gachafeed 列有效"},
- {c:"AZHGG7H2ZQZS",g:"mat",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"Timesaver、Genshin.im、Kaption、Gamertag Mythras、Lawod、Gachafeed 列有效"},
- {c:"ANASTASYA",g:"mat",gem:0,r:"摩拉×20,000、大英雄的經驗×2、精鍛用魔礦×2",tag:"Timesaver、Genshin.im、Kaption、Gamertag Mythras、Lawod、Gamevika 列有效"},
- {c:"GS73XIABBB",g:"mat",gem:0,r:"摩拉×30,000、大英雄的經驗×3、精鍛用魔礦×5",tag:"Timesaver、Genshin.im、Kaption、Lawod、Gamevika 列有效；Gachafeed 標為有爭議（有玩家回報無法兌換）；四組 GS73X 碼獎勵相同，Lawod 表示每個帳號只能擇一領取"},
- {c:"GS73XOQOTQ",g:"mat",gem:0,r:"摩拉×30,000、大英雄的經驗×3、精鍛用魔礦×5",tag:"Genshin.im、Icy Veins、igitems、Gamertag Mythras、Gachafeed、Lawod 列有效；四組 GS73X 碼獎勵相同，Lawod 表示每個帳號只能擇一領取"},
- {c:"GS73XANLRT",g:"mat",gem:0,r:"摩拉×30,000、大英雄的經驗×3、精鍛用魔礦×5",tag:"Genshin.im、Gamertag Mythras、Lawod 列有效；四組 GS73X 碼獎勵相同，Lawod 表示每個帳號只能擇一領取"},
- {c:"GS73XANALH",g:"mat",gem:0,r:"摩拉×30,000、大英雄的經驗×3、精鍛用魔礦×5",tag:"Genshin.im、Lawod 列有效，Gamertag Mythras 標為未確認；四組 GS73X 碼獎勵相同，Lawod 表示每個帳號只能擇一領取"},
- {c:"POYMANSXF877",g:"try",gem:20,r:"原石×20、複製晶（Geodes of Replication）×160",tag:"可能已過期：非官方期限 12/16 00:00（UTC+8，Gamertag Mythras 引述創作者）已過；多個來源（更新於期限前）仍列有效，可以試一次"},
- {c:"KHTQ9H12ZRJO",g:"try",gem:60,r:"原石×60、冒險家的經驗×5",tag:"來源少：igitems 列有效，Gamertag Mythras、Gamevika 標為未確認"},
- {c:"2BJ64QRZ7RT8",g:"try",gem:60,r:"原石×60、冒險家的經驗×5",tag:"來源不一致：Lawod 列有效，但 Dexerto、Pocket Tactics、igitems、Beebom 列為過期"},
- {c:"YSUQJBOHAYII",g:"try",gem:60,r:"原石×60、冒險家的經驗×5",tag:"未確認：Gamertag Mythras、Gamevika 僅列為未確認"},
- {c:"GENSHINGIFT",g:"try",gem:50,r:"原石×50、大英雄的經驗×3",tag:"常駐碼；Dexerto、Genshin.im 等列有效，但 Timesaver 列為有爭議"},
+ {c:"TsaritsasCallToArms",g:"live",gem:40,r:"原石×40、大英雄的經驗×3、摩拉×20,000",exp:new Date("2027-01-15T23:59:00+08:00"),tag:"官方限時碼（7.3 女皇招集令活動）；HoYoverse 公告可兌換至 2027/1/15 23:59"},
+ {c:"BDDXLL2RKD9S",g:"on",gem:60,r:"原石×60、冒險家的經驗×5",tag:"Timesaver、Genshin.im、Gachafeed、Prydwen、Kaption 等列有效"},
+ {c:"PJ2KEBRAYSRM",g:"on",gem:60,r:"原石×60、冒險家的經驗×5",tag:"Timesaver、Genshin.im、Gachafeed、Prydwen、Kaption 等列有效；非官方期限：Gachafeed 寫 12/29，另有 HoYoLAB 玩家文寫只到 7.2 版本結束，請盡快領"},
+ {c:"QYJWFB784MFL",g:"on",gem:60,r:"原石×60、冒險家的經驗×5",tag:"Timesaver、Genshin.im、Gachafeed、Prydwen、Kaption 等列有效"},
+ {c:"AmongSnezhnaya",g:"mat",gem:0,r:"摩拉×20,000、大英雄的經驗×3、霜醋栗冰淇淋（Rimecurrant Ice Cream）、薄荷果凍（Mint Jelly）",tag:"12/16 官方 X 發布，未公布期限"},
+ {c:"ULBBS93Q1I7R",g:"mat",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"12/16 新出現；Beebom、Haruis、Prydwen 列有效，未公布期限"},
+ {c:"CDOF4X83H7X2",g:"mat",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"Timesaver、Genshin.im、Prydwen、Beebom 列有效；Gachafeed 列為過期"},
+ {c:"AZHGG7H2ZQZS",g:"mat",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"Timesaver、Genshin.im、Prydwen、Beebom 列有效；Gachafeed 列為過期"},
+ {c:"ANASTASYA",g:"mat",gem:0,r:"摩拉×20,000、大英雄的經驗×2、精鍛用魔礦×2",tag:"Timesaver、Genshin.im、Gachafeed、Kaption、Prydwen 等列有效"},
+ {c:"GS73XIABBB",g:"mat",gem:0,r:"摩拉×30,000、大英雄的經驗×3、精鍛用魔礦×5",tag:"Timesaver、Genshin.im、Kaption、Prydwen 等列有效；Gachafeed 標為有爭議；GS73X 系列碼獎勵相同，每個帳號可能只能擇一領取"},
+ {c:"GS73XOQOTQ",g:"mat",gem:0,r:"摩拉×30,000、大英雄的經驗×3、精鍛用魔礦×5",tag:"Timesaver、Genshin.im、Beebom、Prydwen 等列有效；Gachafeed 標為有爭議；GS73X 系列碼獎勵相同，每個帳號可能只能擇一領取"},
+ {c:"GS73XANLRT",g:"mat",gem:0,r:"摩拉×30,000、大英雄的經驗×3、精鍛用魔礦×5",tag:"Timesaver、Genshin.im、Prydwen 列有效；Prydwen 寫 12/24 12:00（UTC+8）失效（非官方公告）；GS73X 系列碼獎勵相同，每個帳號可能只能擇一領取"},
+ {c:"GS73XANALH",g:"mat",gem:0,r:"摩拉×30,000、大英雄的經驗×3、精鍛用魔礦×5",tag:"Genshin.im、HoYoBuild、Dogdrip 列有效；GS73X 系列碼獎勵相同，每個帳號可能只能擇一領取"},
+ {c:"GS73XDGELU",g:"mat",gem:0,r:"摩拉×30,000、大英雄的經驗×3、精鍛用魔礦×5",tag:"12/16 起出現：Prydwen、Dogdrip 列有效；GS73X 系列碼獎勵相同，每個帳號可能只能擇一領取"},
+ {c:"POYMANSXF877",g:"try",gem:20,r:"原石×20、複製晶（Geodes of Replication）×160",tag:"可能已過期：非官方期限 12/16 00:00（UTC+8）已過，Gachafeed 已下架；Genshin.im、Prydwen、Beebom 仍列有效，可以試一次"},
+ {c:"KHTQ9H12ZRJO",g:"try",gem:60,r:"原石×60、冒險家的經驗×5",tag:"未確認：Prydwen、igitems、Dogdrip 列有效，但 Timesaver 指出尚未證實"},
+ {c:"YSUQJBOHAYII",g:"try",gem:60,r:"原石×60、冒險家的經驗×5",tag:"單一來源：今天只有 Dogdrip 列出"},
+ {c:"GENSHINGIFT",g:"try",gem:50,r:"原石×50、大英雄的經驗×3",tag:"常駐碼；Gachafeed、Genshin.im 等情況不一，Timesaver 標為狀態不明，Arena Esports 稱已停用"},
  {c:"OIKNU9V82C8X",g:"try",gem:0,r:"摩拉×20,000、精鍛用魔礦×5、冒險家的經驗×5、料理",tag:"單一來源：先前只有 Wotpack（12/10）列出，今天查的來源未收錄"},
- {c:"AZHG3SKV31LU",g:"try",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"來源少：Gamertag Mythras 標為未確認，可能是 AZHGG7H2ZQZS 的誤植"},
+ {c:"AZHG3SKV31LU",g:"try",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"來源少：先前僅見未確認紀錄，可能是 AZHGG7H2ZQZS 的誤植"},
+ {c:"OKTCV81F9H8D",g:"try",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"來源不一致：曾列入過期清單；今天 Prydwen、Beebom 等又列為有效，但 Genshin.im、Gachafeed 未收錄"},
+ {c:"DATG5HG1PL89",g:"try",gem:0,r:"摩拉×10,000、冒險家的經驗×10、精鍛用良礦×5、料理×10",tag:"來源不一致：曾列入過期清單；今天 Prydwen、Beebom 等又列為有效，但 Genshin.im、Gachafeed 未收錄"},
 ];
 const KEY="genshin-redeem-log-v1";
 let log={};
@@ -180,7 +185,7 @@ function render(){
 
 function shareText(){
   const live=CODES.filter(x=>!isDead(x)&&x.g!=="try");
-  return "🎁 原神兌換碼（國際服／亞服）\n"+live.map(x=>`${x.c}｜${x.r}\n${BASE+x.c}`).join("\n\n")+"\n\n"+(Date.now()<LIVE_END?"⏰ 7.3 前瞻直播碼（300 原石）將於 12/7 12:00（UTC+8）失效，快領！":"目前沒有進行中的直播碼。")+"素材碼與一般碼多未公布期限，要領請盡早！";
+  return "🎁 原神兌換碼（國際服／亞服）\n"+live.map(x=>`${x.c}｜${x.r}\n${BASE+x.c}`).join("\n\n")+"\n\n"+(Date.now()<LIVE_END?"⏰ 官方限時碼 TsaritsasCallToArms（40 原石）將於 2027/1/15 23:59（UTC+8）失效，記得領！":"目前沒有進行中的直播碼。")+"素材碼與一般碼多未公布期限，要領請盡早！";
 }
 
 document.addEventListener("click",async e=>{
@@ -197,7 +202,7 @@ document.getElementById("yesReset").onclick=()=>{log={};save();render();document
 
 function tick(){
   const ms=LIVE_END-Date.now(),el=document.getElementById("cd");
-  if(ms<=0){el.textContent="目前沒有進行中的直播碼";document.getElementById("liveNote").textContent="7.3 前瞻直播碼已於 12/7 12:00（UTC+8）失效；7.3 版本 12/16 更新，Timesaver 指出維護補償 300 原石會寄到遊戲信箱（非兌換碼）";if(!tick.done){tick.done=1;render()}return}
+  if(ms<=0){el.textContent="目前沒有進行中的直播碼";document.getElementById("liveNote").textContent="女皇招集令限時碼 TsaritsasCallToArms 已於 2027/1/15 23:59（UTC+8）失效";if(!tick.done){tick.done=1;render()}return}
   const h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4),s=Math.floor(ms%6e4/1e3);
   el.textContent=`剩 ${h} 時 ${String(m).padStart(2,"0")} 分 ${String(s).padStart(2,"0")} 秒`;
 }
