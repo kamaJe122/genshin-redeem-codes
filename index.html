@@ -72,7 +72,7 @@ textarea{width:100%;min-height:120px;font-family:var(--f-mono);font-size:12px;ba
 <div class="wrap">
   <header>
     <h1>原神兌換碼簿</h1>
-    <p class="sub">國際服／亞服（Asia）適用・資料查核於 2026/12/24 08:55（UTC+8）・點「前往兌換」會自動記下兌換時間</p>
+    <p class="sub">國際服／亞服（Asia）適用・資料查核於 2026/12/25 09:00（UTC+8）・點「前往兌換」會自動記下兌換時間</p>
   </header>
 
   <div class="stats">
@@ -97,10 +97,10 @@ textarea{width:100%;min-height:120px;font-family:var(--f-mono);font-size:12px;ba
   <section><h2>限時直播碼／官方限時碼 <small>1 組・40 原石・官方公布失效時間</small></h2><div class="list" id="g-live"></div></section>
   <section><h2>一般有效碼 <small>3 組・共 180 原石・至少兩個來源列為有效</small></h2><div class="list" id="g-on"></div></section>
   <section><h2>素材碼 <small>6 組・沒有原石，但有摩拉／經驗／礦石／料理</small></h2><div class="list" id="g-mat"></div></section>
-  <section><h2>可以試試看 <small>12 組・共 230 原石・來源不一致或只有單一來源，失敗很正常</small></h2><div class="list" id="g-try"></div></section>
+  <section><h2>可以試試看 <small>10 組・共 230 原石・來源不一致或只有單一來源，失敗很正常</small></h2><div class="list" id="g-try"></div></section>
 
   <details><summary>已確認過期（不必再試）</summary>
-    <div class="dead-list">POYMANSXF877（12/22 Gachafeed、Dotesports 列為過期，Timesaver 標為爭議）・CDOF4X83H7X2、AZHGG7H2ZQZS（12/22 Gachafeed、Dotesports、TheClick 列為過期或不在有效清單）・2BJ64QRZ7RT8（12/17 Genshin.im、Dotesports、igitems 列為過期）・THEWORLDSHELOVES・CRYOARCHONAFS・THEHEADMAID（12/7 12:00 官方期限已過）・SB8UJ9H7NH8V（Timesaver 12/6 更正為 2023 年舊碼）・ArchonsAnswers（11/29 00:00 官方期限已過）・MIJIQ23V2437（11/29 Gachafeed、Pocket Tactics、Game8 列為過期）・NEEIJB764CA3・Y6JYMKV6JKSL・PNKZ3WLNN8G6（11/24 Timesaver、Pocket Tactics 列為過期）・QYJW92K1DS3X・QYJW21ZVV5Z8・QYJWQVRI39BE（11/24 四個來源皆未列為有效）</div>
+    <div class="dead-list">GS73XANLRT（12/24 12:00 Prydwen 公布期限已過，其他來源亦未收錄）・GS73XANALH（12/25 Timesaver、Prydwen、Gachafeed 皆未收錄）・POYMANSXF877（12/22 Gachafeed、Dotesports 列為過期，Timesaver 標為爭議）・CDOF4X83H7X2、AZHGG7H2ZQZS（12/22 Gachafeed、Dotesports、TheClick 列為過期或不在有效清單）・2BJ64QRZ7RT8（12/17 Genshin.im、Dotesports、igitems 列為過期）・THEWORLDSHELOVES・CRYOARCHONAFS・THEHEADMAID（12/7 12:00 官方期限已過）・SB8UJ9H7NH8V（Timesaver 12/6 更正為 2023 年舊碼）・ArchonsAnswers（11/29 00:00 官方期限已過）・MIJIQ23V2437（11/29 Gachafeed、Pocket Tactics、Game8 列為過期）・NEEIJB764CA3・Y6JYMKV6JKSL・PNKZ3WLNN8G6（11/24 Timesaver、Pocket Tactics 列為過期）・QYJW92K1DS3X・QYJW21ZVV5Z8・QYJWQVRI39BE（11/24 四個來源皆未列為有效）</div>
   </details>
 
   <div class="note">兌換條件
@@ -128,8 +128,6 @@ const CODES=[
  {c:"ANASTASYA",g:"mat",gem:0,r:"摩拉×20,000、大英雄的經驗×2、精鍛用魔礦×2",tag:"Timesaver、Gachafeed、Prydwen、TheClick 等列有效"},
  {c:"GS73XIABBB",g:"mat",gem:0,r:"摩拉×30,000、大英雄的經驗×3、精鍛用魔礦×5",tag:"Gachafeed（12/23）、VGTimes、TheClick 列有效；GS73X 系列碼獎勵相同，每個帳號可能只能擇一領取"},
  {c:"GS73XOQOTQ",g:"mat",gem:0,r:"摩拉×30,000、大英雄的經驗×3、精鍛用魔礦×5",tag:"Gachafeed、Prydwen、TheClick、Dotesports 列有效；GS73X 系列碼獎勵相同，每個帳號可能只能擇一領取"},
- {c:"GS73XANLRT",g:"try",gem:0,r:"摩拉×30,000、大英雄的經驗×3、精鍛用魔礦×5",tag:"單一來源：僅 Prydwen（12/19）列有效，Timesaver、Gachafeed 已未收錄；Prydwen 寫 12/24 12:00（UTC+8）失效（非官方公告）；獎勵與 GS73X 系列相同"},
- {c:"GS73XANALH",g:"try",gem:0,r:"摩拉×30,000、大英雄的經驗×3、精鍛用魔礦×5",tag:"來源不足：Timesaver、Gachafeed、Prydwen 今天都未收錄；GS73X 系列碼獎勵相同，每個帳號可能只能擇一領取"},
  {c:"GS73XDGELU",g:"mat",gem:0,r:"摩拉×30,000、大英雄的經驗×3、精鍛用魔礦×5",tag:"Timesaver（12/20）、VGTimes（12/19）列有效，Gachafeed 12/23 已未收錄；GS73X 系列碼獎勵相同，每個帳號可能只能擇一領取"},
  {c:"YSUQJBOHAYII",g:"try",gem:60,r:"原石×60、冒險家的經驗×5",tag:"來源少：僅 Dogdrip、Prydwen 列出；Timesaver、Gachafeed 未收錄"},
  {c:"QIZSPTZEZGVG",g:"try",gem:60,r:"原石×60、冒險家的經驗×5",tag:"單一來源：12/19 僅 Prydwen 列有效，其他來源未收錄"},
